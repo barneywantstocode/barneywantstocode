@@ -8,3 +8,4 @@ I dislike competitive programming but find the process of solving quite intrigui
 
 Outside this, I play badminton, basketball and football at a semi-pro level (used to), now I just chill, create content and look for a job :(
 
+[![Barani's GitHub stats](https://github-stats-extended.vercel.app/api?username=barneywantstocode&rank_icon=github&hide_title=true&show_icons=true&include_all_commits=true&theme=rose_pine)](https://github-stats-extended.vercel.app/api?username=barneywantstocode&rank_icon=github&hide_title=true&show_icons=true&include_all_commits=true&theme=rose_pine)
