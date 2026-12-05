@@ -6,5 +6,5 @@ Currently working on small projects and looking to intern for startups (onsite) 
 
 I dislike competitive programming but find the process of solving quite intriguing. 
 
-Outside this, I play badminton, basketball and football at a semi-pro level (used to), now I just chill and look for a job :(
+Outside this, I play badminton, basketball and football at a semi-pro level (used to), now I just chill, create content and look for a job :(
 
