@@ -1,4 +1,4 @@
-## Bonjour mes amis 🐙
+## 🐙 Bonjour mes amis
 
 I'm a 19 y/o cs eng. student in Karnataka, India.
 
