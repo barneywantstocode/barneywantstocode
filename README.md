@@ -20,4 +20,6 @@
 ## 💻 Featured Youtube Videos:
 ![Featured Youtube videos](https://ytcards.demolab.com/?id=ph0-PDNwnGI&title=LeetCode+238.+Product+of+Array+Except+Self+|+Neetcode+150+|+Barneywantstofilm&lang=en&timestamp=1796504400)
 
+[<img src="https://custom-icon-badges.demolab.com/badge/-Subscribe%20For%20More-red?style=for-the-badge&logo=video&logoColor=white"/>](https://www.youtube.com/@BarneyWantsToFilm?sub_confirmation=1)
+
 
