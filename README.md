@@ -7,7 +7,7 @@
 </ul>
 
 ### Do check out my repos down below
-
+<!-- stats from "github-stats-extended.vercel.app" wizard -->
 [![GitHub Stats](https://github-stats-extended.vercel.app/api?username=barneywantstocode&rank_icon=github&hide_title=true&show_icons=true&include_all_commits=true&theme=maroongold)](https://github-stats-extended.vercel.app/api?username=barneywantstocode&rank_icon=github&hide_title=true&show_icons=true&include_all_commits=true&theme=maroongold)
 
 ## 🧰 Languages & Tools:
